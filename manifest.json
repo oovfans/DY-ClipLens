@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "拾影 · 短视频地址助手",
+  "version": "1.4.0",
+  "description": "通过抖音分享链接查找单条视频，复制地址或选择保存位置。",
+  "permissions": [
+    "scripting",
+    "downloads",
+    "clipboardRead"
+  ],
+  "host_permissions": [
+    "https://*.douyin.com/*",
+    "https://*.iesdouyin.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.douyin.com/video/*"
+      ],
+      "js": [
+        "detail.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "拾影 · 视频地址"
+  }
+}

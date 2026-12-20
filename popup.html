@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>拾影</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:390px;color:#162c29;font:14px/1.6 "Microsoft YaHei",sans-serif;background:#f8faf8}
+header,footer,section,nav{display:flex;align-items:center;gap:10px}header{padding:19px 18px 13px;background:#123c34;color:white}svg{color:#a7f6be}h1{margin:0;font-size:19px;letter-spacing:2px}small{display:block;color:#bcd5cc;max-width:205px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+button{cursor:pointer;font:inherit;font-size:13px;border:0;border-radius:8px;padding:9px 14px;color:#184439;background:#e5efea;transition:.15s}button:hover{filter:brightness(.94);transform:translateY(-1px)}button:active{transform:translateY(1px)}header button{margin-left:auto;background:#b4f5c7}
+nav,footer{justify-content:space-between;padding:10px 18px;font-size:12px;color:#536661}nav button{background:none;padding:4px}
+main{max-height:382px;overflow:auto;background:white}article{border-top:1px solid #dee7e2;padding:14px 18px}b{font-size:15px}em{font-style:normal;color:#007553;font-size:12px}span{margin-left:auto;color:#586862;font-size:12px}input{width:100%;border:none;border-radius:4px;background:#f2f5f3;color:#40544f;padding:8px;font:13px Consolas,monospace;margin:10px 0}section button:last-child{background:#09694f;color:white}section button{flex:1}p{text-align:center;padding:32px 12px;color:#526761;line-height:2}footer{border-top:1px solid #dee7e2}details{font-size:12px;color:#577169;margin-bottom:8px}
+#match{flex:0 0 auto;white-space:nowrap}#share{height:39px;border-radius:8px}
+</style>
+<header><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M3 13V4h10m10 0h10v9m0 10v9H23M13 32H3v-9"/><path fill="currentColor" d="M14 11l11 7-11 7z"/></svg><div><h1>拾影</h1><small>抖音分享链接解析</small></div></header>
+<div style="padding:12px 18px 0"><section><input id="share" style="margin:0;flex:1;min-width:0;background:white;border:1px solid #cddbd5" placeholder="粘贴抖音分享口令或链接" aria-label="抖音分享链接"><button id="match">查下载地址</button></section></div>
+<nav><strong>正在检测…</strong></nav><div id="caption" hidden style="padding:10px 18px;background:#e5efea;max-height:108px;overflow:auto;overflow-wrap:anywhere"></div><main></main><footer role="status">链接可能限时有效，请勿公开分享。</footer>
+<script src="share.js"></script><script src="popup.js"></script></html>
+
+
